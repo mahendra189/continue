@@ -1,0 +1,13 @@
+[project]
+name = "continuedb"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb==0.5.11",
+    "fastapi==0.115.2",
+    "ollama==0.3.3",
+    "sentence-transformers==3.2.1",
+    "uvicorn==0.32.0",
+]
